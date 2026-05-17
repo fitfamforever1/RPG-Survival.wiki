@@ -42,7 +42,7 @@ You can either host the server **on your own PC** or use a **third-party hosting
 | | |
 |---|---|
 | ✅ **Pros** | Server is online 24/7. Players can connect immediately. |
-| ❌ **Cons** | Monthly cost. More complex setup. (Purchase the installation addon to have Oak set it up for you.) |
+| ❌ **Cons** | Monthly cost. More complex setup. (Purchase the installation addon to have OZ set it up for you.) |
 
 ---
 
@@ -52,14 +52,12 @@ You can either host the server **on your own PC** or use a **third-party hosting
 
 ### RAM Requirements by Package
 
-| Package / Addon | Game Modes Included | Minimum RAM |
+| Package | Recommended Players | Recommended RAM |
 |---|---|---|
-| Default / Minigames | Bedwars, Skywars, TNT Run, Build Battle, Duels, The Bridge + Lobby | 4 GB |
-| Proxy | Required only if you have addons | 0.5 GB (512 MB) |
-| Survival Addon | Survival | 4 GB |
-| Skyblock Addon | Skyblock | 4 GB |
-| Prison Addon | Prison | 4 GB |
-| Factions Addon | Factions | 2.5 GB |
+| RPG Survival | 1–5 Players | 6 GB RAM |
+| RPG Survival | 5–15 Players | 8 GB RAM |
+| RPG Survival | 15–30 Players | 10-12 GB RAM |
+| RPG Survival | 30–50 Players | 16 GB RAM |
 
 > 💡 Minecraft 1.20+ requires significant resources. For Survival, Prison, and Skyblock, aim for **4–10 GB RAM** for 5–10 players. Avoid budget hosting.
 
