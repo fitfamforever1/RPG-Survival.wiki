@@ -8,7 +8,7 @@
 
 | Server | Java Version | Server JAR |
 |---|---|---|
-| MMORPG Survival | Java 21 | Paper 1.21.4 |
+| MMORPG Survival | Java 21 | Paper 1.21.5 |
 
 > ⚠️ Setting the wrong Java version will cause most plugins to fail on startup.
 
