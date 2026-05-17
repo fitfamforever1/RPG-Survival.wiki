@@ -1,6 +1,6 @@
 # MMORPG Survival
 
-**[[🏠 Home](https://claude.ai/chat/Home)](Home)**
+**[[🏠 Home](https://github.com/fitfamforever1/RPG-Survival/wiki)]**
 
 ---
 
