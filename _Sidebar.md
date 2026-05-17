@@ -1,24 +1,23 @@
 # MMORPG Survival
-
-**[[🏠 Home](https://claude.ai/chat/Home)](Home)**
+### [[🏠 Home](https://github.com/fitfamforever1/RPG-Survival/wiki)](https://github.com/fitfamforever1/RPG-Survival/wiki)
 
 ---
 
 **📦 Installation**
-- [[Hosting Options](https://claude.ai/chat/Hosting-Options)](Hosting-Options)
-- [[Selecting a Hosting Service](https://claude.ai/chat/Selecting-a-Hosting-Service)](Selecting-a-Hosting-Service)
-- [[Installing on PC](https://claude.ai/chat/Installing-on-PC)](Installing-on-PC)
-- [[Installing on a Web Host](https://claude.ai/chat/Installing-on-a-Web-Host)](Installing-on-a-Web-Host)
+- [[Hosting Options](https://github.com/fitfamforever1/RPG-Survival/wiki/Hosting-Options)](https://github.com/fitfamforever1/RPG-Survival/wiki/Hosting-Options)
+- [[Selecting a Hosting Service](https://github.com/fitfamforever1/RPG-Survival/wiki/Selecting-a-Hosting-Service)](https://github.com/fitfamforever1/RPG-Survival/wiki/Selecting-a-Hosting-Service)
+- [[Installing on PC](https://github.com/fitfamforever1/RPG-Survival/wiki/Installing-on-PC)](https://github.com/fitfamforever1/RPG-Survival/wiki/Installing-on-PC)
+- [[Installing on a Web Host](https://github.com/fitfamforever1/RPG-Survival/wiki/Installing-on-a-Web-Host)](https://github.com/fitfamforever1/RPG-Survival/wiki/Installing-on-a-Web-Host)
 
 ---
 
 **⚙️ Configuration**
-- [[Admin Commands](https://claude.ai/chat/Admin-Commands)](Admin-Commands)
-- [[Setting Up a Webstore](https://claude.ai/chat/Setting-Up-a-Webstore)](Setting-Up-a-Webstore)
+- [[Admin Commands](https://github.com/fitfamforever1/RPG-Survival/wiki/Admin-Commands)](https://github.com/fitfamforever1/RPG-Survival/wiki/Admin-Commands)
+- [[Setting Up a Webstore](https://github.com/fitfamforever1/RPG-Survival/wiki/Setting-Up-a-Webstore)](https://github.com/fitfamforever1/RPG-Survival/wiki/Setting-Up-a-Webstore)
 
 ---
 
 **📋 Info**
-- [[FAQs](https://claude.ai/chat/FAQs)](FAQs)
-- [[Terms of Service](https://claude.ai/chat/Terms-of-Service)](Terms-of-Service)
-- [[Credits](https://claude.ai/chat/Credits)](Credits)
+- [[FAQs](https://github.com/fitfamforever1/RPG-Survival/wiki/FAQs)](https://github.com/fitfamforever1/RPG-Survival/wiki/FAQs)
+- [[Terms of Service](https://github.com/fitfamforever1/RPG-Survival/wiki/Terms-of-Service)](https://github.com/fitfamforever1/RPG-Survival/wiki/Terms-of-Service)
+- [[Credits](https://github.com/fitfamforever1/RPG-Survival/wiki/Credits)](https://github.com/fitfamforever1/RPG-Survival/wiki/Credits)
