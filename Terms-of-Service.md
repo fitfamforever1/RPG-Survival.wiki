@@ -20,3 +20,4 @@ By purchasing MMORPG Survival, you automatically agree to these terms.
 10. Purchasing gives you a copy of the resource — modifying it does not make you the owner of the original.
 11. You become the server owner upon launch; FitFam Studio retains ownership of the development and configuration files.
 12. Resources cannot be used to create new products for resale.
+13. We only provide support for our setup's latest version. If you need help updating, reach out to us on discord.
