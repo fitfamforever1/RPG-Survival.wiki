@@ -1,5 +1,5 @@
 # MMORPG Survival
-### [[🏠 Home](https://github.com/fitfamforever1/RPG-Survival/wiki)]
+### [Home](https://github.com/fitfamforever1/RPG-Survival/wiki)
 
 ---
 
