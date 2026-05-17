@@ -32,22 +32,12 @@ You have two options:
 <details>
 <summary><strong>What do I do after buying the Installation Addon?</strong></summary>
 
-Message OZ on [Discord](https://discord.gg/wFZuxpgpqv) with your hosting panel details. Then either:
+Make ticket on [Discord](https://discord.gg/wFZuxpgpqv) with your hosting panel details. Then either:
 
 - Add OZ as a sub-user on your panel, **or**
 - Share your panel login credentials directly
 
 OZ will handle the full setup from there.
-
-</details>
-
-<details>
-<summary><strong>What do I do after buying the Webstore Addon?</strong></summary>
-
-1. Create a [Tebex](https://www.tebex.io/) account.
-2. Add OZ as a sub-user on your Tebex store.
-3. If your store isn't yet linked to your Minecraft server, provide your hosting panel details so OZ can connect them (skip if you also bought the installation addon).
-4. Message OZ on [Discord](https://discord.gg/wFZuxpgpqv) to get started.
 
 </details>
 
