@@ -26,20 +26,27 @@ These commands work from the server console or in-game as an operator.
 
 | Category | Ranks |
 |---|---|
-| Admin | `helper` · `trialmod` · `moderator` · `srmod` · `admin` · `manager` · `developer` · `owner` |
-| Player | `default` · `vip` · `vip+` · `mvp` · `elite` · `legend` · `warlord` · `champion` · `wizzard` · `exotic` |
+| Admin | `helper` · `moderator` · `admin` · `coowner` · `owner` |
+| Player | `default` · `vip` · `vip+` · `mvp` · `mvp+` · `mvp++` |
 
 ---
 
-## Survival Commands
+## Admin Commands
 
 | Action | Command |
 |---|---|
-| Claim admin panel | `/claim admin` |
-| Give crates | `/excellentcrates key give {username} {crate} {amount}` |
-| Reset daily/weekly rewards | `/axrewards reset {username}` |
+| Clear playerdata | `/wipe {username}` |
+| Start Farming Festival | `/startfarmingevent` |
+| End Farming Festival | `/endfarmingevent` |
+| Start Fishing Tournament | `/startfishingevent` |
+| End Fishing Tournament | `/endfishingevent` |
+| Give Pets | `/petgive {username} {pet1-pet23}` |
+| Remove Pets | `/petremove {username} {pet1-pet23}` |
+| Item Menu | `/serveritem show` |
 
-**Crate types:** `vote` · `weekly` · `rankup` · `economy` · `netherite`
+
+
+**Crate types:** `vote` · `daily` · `weekly` · `monthly` · `event`
 
 ---
 
