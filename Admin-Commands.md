@@ -31,7 +31,7 @@ These commands work from the server console or in-game as an operator.
 
 ---
 
-## Admin Commands
+## RPG Commands
 
 | Action | Command |
 |---|---|
