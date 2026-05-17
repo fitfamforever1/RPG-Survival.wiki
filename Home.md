@@ -59,7 +59,7 @@ You can either host the server **on your own PC** or use a **third-party hosting
 | RPG Survival | 15–30 Players | 10-12 GB RAM |
 | RPG Survival | 30–50 Players | 16 GB RAM |
 
-> 💡 Minecraft 1.20+ requires significant resources. For Survival, Prison, and Skyblock, aim for **4–10 GB RAM** for 5–10 players. Avoid budget hosting.
+> 💡 Minecraft 1.20+ requires significant resources. MMORPG Survival is optimized but still requires alot of resources to run. Avoid budget hosting and preload chunks using [chunky](https://modrinth.com/plugin/chunky)
 
 ### Purchasing Options
 
