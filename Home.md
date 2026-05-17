@@ -22,20 +22,7 @@
 
 ## Overview
 
-Oak Network is a plug-and-play Minecraft server network with **10 game modes in a single setup**:
-
-| Game Mode | Server |
-|---|---|
-| Bedwars | Lobby & Minigames |
-| Skywars | Lobby & Minigames |
-| TNT Run | Lobby & Minigames |
-| Build Battle | Lobby & Minigames |
-| Duels | Lobby & Minigames |
-| The Bridge | Lobby & Minigames |
-| Survival | Survival Addon |
-| Skyblock | Skyblock Addon |
-| Prison | Prison Addon |
-| Factions | Factions Addon |
+**MMORPG Survival** is a plug-and-play server setup developed and maintained by **FitFam Studio**. It features a wide range of unique mechanics and gameplay systems inspired by **Hypixel SkyBlock**.
 
 ---
 
