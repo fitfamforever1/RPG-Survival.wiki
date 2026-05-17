@@ -43,8 +43,13 @@ These commands work from the server console or in-game as an operator.
 | Give Pets | `/petgive {username} {pet1-pet23}` |
 | Remove Pets | `/petremove {username} {pet1-pet23}` |
 | Item Menu | `/serveritem show` |
-
-
+| Set Item Rarity Global | `/rarityset {item name} {common, uncommon, rare, epic, legendary}` |
+| Remove Item Rarity Global | `/rarityremove {item name}` |
+| Set Item Rarity Specfic | `/raritysetnbt {common, uncommon, rare, epic, legendary}` |
+| Item Rarity List | `/raritylist` |
+| Slayer Boss Spawn | `/mm mobs spawn {zombie1-4, skeleton1-4, enderman1-4, blaze1-4}` |
+| Set Item Mana | `/manaitem {held, wear} {mana ammount}` |
+| Set Item Mana | `/manaitemremove` |
 
 **Crate types:** `vote` · `daily` · `weekly` · `monthly` · `event`
 
