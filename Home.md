@@ -1,7 +1,7 @@
-# Oak Network — Wiki
+# MMORPG Survival — Wiki
 
-> **Purchase required.** These docs assume you already own a valid license from [BuiltByBit](https://builtbybit.com/resources/oak-network-l-10-gamemodes-in-1-lobby.28121/).  
-> For support, join the [Discord server](https://discord.gg/23azaUMH8N) or add `oak7701` on Discord.
+> **Purchase required.** These docs assume you already own a valid license from [BuiltByBit](https://builtbybit.com/resources/mmorpg-survival.107704/).  
+> For support, join the [Discord server](https://discord.gg/wFZuxpgpqv) or add `ozneverdies` on Discord.
 
 ---
 
