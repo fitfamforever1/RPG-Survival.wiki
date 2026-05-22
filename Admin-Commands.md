@@ -20,7 +20,6 @@ These commands work from the server console or in-game as an operator.
 | Kick player | `/kick {username} {reason}` |
 | Mute player | `/mute {username}` or `/mute {username} {time} {reason}` |
 | Give money | `/eco give {username} {amount}` |
-| Open admin menu | `/admin` |
 
 ### Available Ranks
 
